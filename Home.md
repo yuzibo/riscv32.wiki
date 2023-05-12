@@ -8,8 +8,8 @@ Welcome to the yubos riscv32 wiki!
 5. 修改start-qemu.sh [替换如下image]
 
 # 1 download riscv32 image
-[pre-built Debian riscv32 ext2 image](https://drive.google.com/file/d/1HjiCCEN2RQHalWvtGLSIQyUOFIwR3db3/view?usp=share_link)
 
+[pre-built Debian riscv32 ext2 image](https://drive.google.com/file/d/19mZld9U5IfaKI-seApFcGscPNliabfYh/view?usp=share_link)
 
 # 2 start qemu
 将 `start-qemu.sh`做如下修改:
@@ -21,3 +21,4 @@ Welcome to the yubos riscv32 wiki!
 
 `sudo bash start-qemu.sh`
 
+passwd: debian
