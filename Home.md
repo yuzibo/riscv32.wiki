@@ -11,8 +11,10 @@ Welcome to the yubos riscv32 wiki!
 # 1 download riscv32 image
 You can downlaod:
 [pre-built Debian riscv32 ext2 image](https://drive.google.com/file/d/19mZld9U5IfaKI-seApFcGscPNliabfYh/view?usp=share_link)
-Or to make ext2/4 format image by hand:
+
+Or to make an ext2/4 format image by hand:
 ```bash
+0. wget https://mirror.iscas.ac.cn/vimeros/yubos-extra/sid-riscv32-yubos-rootfs.tar.gz
 1. sudo apt install e2fsprogs
 2. sudo dd if=/dev/zero of=debian_rootfs.ext2 bs=1M count=1024
 3. sudo mkfs.ext2 debian_rootfs.ext2
