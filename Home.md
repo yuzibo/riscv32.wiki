@@ -5,7 +5,7 @@ Welcome to the yubos riscv32 wiki!
 2. make qemu_riscv32_virt_defconfig
 3. make
 4. cd output/images/ 
-5. 修改start-qemu.sh [替换如下image]
+5. modify `start-qemu.sh` [Replace the following image]
 
 # 1 download riscv32 image
 
