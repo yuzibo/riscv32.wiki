@@ -8,8 +8,8 @@
 
 ```bash
 sudo sbuild-createchroot --debootstrap=mmdebstrap --arch=riscv32  \
- --include=debian-ports-archive-keyring,ca-certificates,apt       \
- --make-sbuild-tarball=/srv/sid-riscv32-sbuild.tgz    \
-sid /tmp/chroots/sid-riscv32-sbuild/ \
- http://vimer.f3322.net:63017/yubos-repo/
+ --include=debian-ports-archive-keyring,ca-certificates,apt,apt-transport-https,init-system-helpers,debconf,usrmerge  \
+ --make-sbuild-tarball=/srv/sid-riscv32-sbuild.tgz   \
+ sid /tmp/chroots/sid-riscv32-sbuild/  \
+http://vimer.f3322.net:63017/yubos-repo/
 ```
