@@ -1,7 +1,10 @@
 # 1. Pre-requisites
 Assuming the build environment is on an amd64 host, you need to install the components that support riscv32 in advance:
+
 a. [mmdebstrap](http://vimer.f3322.net:63015/yubos/rv32-dependency/mmdebstrap/)
+
 b. [arch-test](http://vimer.f3322.net:63015/yubos/rv32-dependency/arch-test/)
+
 c. [dpkg](http://vimer.f3322.net:63015/yubos/rv32-dependency/dpkg/)
 
 # 2. Build riscv32 chroot
