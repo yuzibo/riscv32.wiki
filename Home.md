@@ -35,6 +35,7 @@ then execute：
 `sudo bash start-qemu.sh`
 
 user： root
+
 passwd: debian
 
 # B. Start from pre-built image
