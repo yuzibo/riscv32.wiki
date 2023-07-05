@@ -22,7 +22,7 @@ After you created riscv32 chroot then you can replace riscv32 chroot tar with mm
 sudo mmdebstrap --arch=riscv32 \
  --variant=buildd --include=ca-certificates,apt-transport-https,init-system-helpers,usrmerge,apt,systemd,udev,debian-ports-archive-keyring  \
  sid sid-riscv32-yubos-rootfs.tar.xz \
- "deb [http://vimer.f3322.net:63017/yubos-](http://vimer.f3322.net:63017/yubos-repo/)[repo](http://vimer.f3322.net:63017/yubos-repo/)[/](http://vimer.f3322.net:63017/yubos-repo/) sid main" \
+ "deb http://vimer.f3322.net:63017/yubos-repo/ sid main" \
  "deb http://vimer.f3322.net:63017/yubos-base-all/ sid main"
 ```
 
