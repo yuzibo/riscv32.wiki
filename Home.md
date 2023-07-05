@@ -1,6 +1,6 @@
 Welcome to the yubos riscv32 wiki!
 
-# Start
+# A. Start from source build
 1. git clone git://git.busybox.net/buildroot
 2. make qemu_riscv32_virt_defconfig
 3. make
@@ -34,4 +34,23 @@ then execute：
 
 `sudo bash start-qemu.sh`
 
+user： root
 passwd: debian
+
+# B. Start from pre-built image
+1. [riscv32 kernel image](http://vimer.f3322.net:63015/yubos/rv32-image/Image)
+2. [Debian riscv32 rootfs](http://vimer.f3322.net:63015/yubos/rv32-image/debian_rv32_rootfs.ext2)
+3. [fw_jump.elf](http://vimer.f3322.net:63015/yubos/rv32-image/fw_jump.elf)
+
+```bash
+qemu-system-riscv32 \
+        -nographic -machine virt \
+        -m 2G \
+        -bios fw_jump.elf \
+               -kernel Image \
+        -drive file=debian_rv32_rootfs.ext2,format=raw,id=hd0  \
+        -device virtio-blk-device,drive=hd0 \
+        -append "init=/lib/systemd/systemd console=ttyS0 rw root=/dev/vda earlycon=sbi" \
+          -device virtio-net-device,netdev=usernet \
+          -netdev user,id=usernet,hostfwd=tcp::"$ssh_port"-:22
+```
