@@ -58,4 +58,4 @@ qemu-system-riscv32 \
 ```
 
 user：`root`
-passed: `debian`
+passwd: `debian`
