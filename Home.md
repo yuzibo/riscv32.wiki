@@ -39,9 +39,9 @@ user： root
 passwd: debian
 
 # B. Start from pre-built image
-1. [riscv32 kernel image](http://vimer.f3322.net:63015/yubos/rv32-image/Image)
-2. [Debian riscv32 rootfs](http://vimer.f3322.net:63015/yubos/rv32-image/debian_rv32_rootfs.ext2)
-3. [fw_jump.elf](http://vimer.f3322.net:63015/yubos/rv32-image/fw_jump.elf)
+1. [riscv32 kernel image](http://vimer.7766.org:63015/yubos/rv32-image/Image)
+2. [Debian riscv32 rootfs](http://vimer.7766.org:63015/yubos/rv32-image/debian_rv32_rootfs.ext2)
+3. [fw_jump.elf](http://vimer.7766.org:63015/yubos/rv32-image/fw_jump.elf)
 
 ```bash
 qemu-system-riscv32 \
