@@ -56,3 +56,6 @@ qemu-system-riscv32 \
         -device virtio-net-device,netdev=usernet \
         -netdev user,id=usernet,hostfwd=tcp::"$ssh_port"-:22
 ```
+
+user：`root`
+passed: `debian`
